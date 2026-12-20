@@ -8,9 +8,9 @@ Standard library only.
 import os
 
 ENTRY_TEXT = (
-    "Whisk a raw egg yolk with a knob of butter and a ladle of hot noodle "
-    "water into a glossy emulsion, then toss the noodles through it until "
-    "every strand shines like carbonara."
+    "Off the heat, whisk a raw egg yolk with butter and hot noodle water "
+    "into a glossy emulsion, then toss noodles through until every strand "
+    "turns silky, rich, and carbonara-shiny."
 )
 
 
