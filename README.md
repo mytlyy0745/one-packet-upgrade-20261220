@@ -6,7 +6,7 @@ Entry for the make.fun competition `u-bryanphan-one-packet-one-genius-upgrade-2e
 One sentence, at most 180 characters, describing the single best real
 upgrade that turns a packet of instant noodles into a restaurant-grade bowl:
 an egg-yolk-and-butter emulsion loosened with hot noodle water and tossed
-through the noodles off the heat, so every strand turns silky, rich, and
+through the noodles off the heat, so each strand turns silky, savory, and
 carbonara-shiny without scrambling the yolk.
 
 ## Run
